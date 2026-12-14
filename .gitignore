@@ -1,0 +1,6 @@
+# WordPress config (DB credentials + auth salts, environment-specific)
+wp-config.php
+
+# Debug/error logs
+wp-content/debug.log
+error_log
